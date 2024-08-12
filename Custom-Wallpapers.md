@@ -1,6 +1,6 @@
 1. The custom box wallpaper system allows for additional wallpapers added by resourcepacks, this page explains how to do that!
 2. Start by downloading 
-[TemplateWallpaperPack.zip](https://github.com/user-attachments/files/16325960/TemplateWallpaperPack.zip)
+[TemplateWallpaperPack.zip](https://github.com/user-attachments/files/16590777/TemplateWallpaperPack.zip)
 3. Place in your instance's resourcepack directory.
 4. Unzip using whatever you like (I use 7zip) and delete the zip file when finished
 5. Start by editing the Folder Name to whatever you'd like, then open the folder and edit the description inside pack.mcmeta aswell
