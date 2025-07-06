@@ -1,0 +1,2 @@
+Servers can provide config overrides by including a `assets\<namespace>\config\more_cobblemon_tweaks.json` in your server resource pack!
+Any config values stored in those configs will override configs on the client!
