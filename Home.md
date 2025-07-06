@@ -1,2 +1,2 @@
-# Dystorian Tweaks Wiki
-- [Custom Box Wallpapers Tutorial](https://github.com/JustAHuman-xD/DystorianTweaks/wiki/Custom-Wallpapers)
+# MoreCobblemonTweaks Wiki
+- [Custom Box Wallpapers Tutorial](https://github.com/JustAHuman-xD/MoreCobblemonTweaks/wiki/Custom-Wallpapers)
